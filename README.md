@@ -24,7 +24,7 @@ Here are some ideas to get you started:
   </p>
 
   <!-- Ganti link di bawah dengan akun aktifmu -->
-  <p>
+  <!--<p>
     <a href="https://ruangkreatif.com/nafi" target="_blank">
       <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
     </a>
@@ -34,7 +34,7 @@ Here are some ideas to get you started:
     <a href="mailto:EMAIL_KAMU@gmail.com">
       <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
-  </p>
+  </p>-->
 </div>
 
 ---
